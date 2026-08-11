@@ -1,0 +1,37 @@
+# Dependencies
+node_modules/
+*/node_modules/
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Build outputs
+dist/
+build/
+
+# Sessions and temp files
+backend/sessions/
+backend/wb_session.json
+backend/wb_session_vps.json
+backend/*.tar.gz
+backend/index.js.server
+backend/funnel_request.json
+backend/funnel_response.json
+backend/wb_api.json
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Test artifacts
+test-results/
